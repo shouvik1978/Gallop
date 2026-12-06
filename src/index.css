@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@import "./styles/tokens.css";
+@import "./styles/base.css";
+@import "./styles/hero.css";
+@import "./styles/plan.css";
+@import "./styles/how.css";
+@import "./styles/band.css";
+@import "./styles/app.css";
+@import "./styles/results.css";
+@import "./styles/pricing.css";
+@import "./styles/footer.css";

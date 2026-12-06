@@ -1,0 +1,68 @@
+:root {
+  /* Core palette tokens (required exact names & hex values) */
+  --bg: #070707;
+  --fg: #F2EFE6;
+  --bone: #F2EFE6;
+  --accent: #C6FF2E;
+  --red: #FF3B2F;
+  --pill-bg: #C6FF2E;
+  --pill-fg: #070707;
+
+  /* Derived surface, hairline, and alpha tokens from palette */
+  --surface-dark: #0A0A0A;
+  --surface-elevated: #121212;
+  --surface-input: #0D0D0D;
+  --surface-nav: rgba(7, 7, 7, 0.86);
+  --surface-hud: rgba(7, 7, 7, 0.72);
+  --surface-chip: rgba(7, 7, 7, 0.58);
+  --line: rgba(242, 239, 230, 0.14);
+  --line-strong: rgba(242, 239, 230, 0.28);
+  --line-ghost: rgba(242, 239, 230, 0.35);
+  --mut: rgba(242, 239, 230, 0.68);
+  --mut-subtle: rgba(242, 239, 230, 0.56);
+  --bone-82: rgba(242, 239, 230, 0.82);
+  --ink-70: rgba(7, 7, 7, 0.7);
+  --ink-62: rgba(7, 7, 7, 0.62);
+  --accent-tint: rgba(198, 255, 46, 0.08);
+  --accent-tint-soft: rgba(198, 255, 46, 0.04);
+  --accent-glow: rgba(198, 255, 46, 0.35);
+  --red-tint: rgba(255, 59, 47, 0.1);
+
+  /* Phase colours (chart & legend) */
+  --phase-base: rgba(198, 255, 46, 0.42);
+  --phase-build: #C6FF2E;
+  --phase-peak: #FF3B2F;
+  --phase-taper: rgba(242, 239, 230, 0.52);
+  --phase-race: #F2EFE6;
+
+  /* Typography tokens (required exact stacks) */
+  --font-display: 'Anton', 'Oswald', Impact, sans-serif;
+  --font-text: 'Inter', system-ui, sans-serif;
+  --font-mono: 'Space Mono', ui-monospace, Menlo, monospace;
+
+  /* Fluid type scale (375px -> 1440px) */
+  --text-h1: clamp(2.7rem, 5.7vw, 5.7rem);
+  --text-h2: clamp(2.5rem, 6.4vw, 5.6rem);
+  --text-h3: clamp(1.35rem, 2vw, 1.75rem);
+  --text-lede: clamp(1rem, 1.3vw, 1.15rem);
+  --text-body: 0.9375rem;
+  --text-mono-sm: 0.75rem;
+  --text-micro: 0.6875rem;
+
+  /* Spacing, layout, radii & borders */
+  --nav-h: 64px;
+  --container-max: 1200px;
+  --gutter: clamp(16px, 3vw, 36px);
+  --section-pad: clamp(72px, 11vw, 150px);
+  --radius-square: 2px;
+  --radius-card: 3px;
+  --radius-pill: 999px;
+  --border-hair: 1px solid var(--line);
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+@media (max-width: 720px) {
+  :root {
+    --nav-h: 58px;
+  }
+}

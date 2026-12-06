@@ -1,0 +1,129 @@
+.final {
+  text-align: center;
+  overflow: hidden;
+  padding-top: clamp(110px, 14vw, 190px);
+}
+
+.final-line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 28px;
+  background: repeating-conic-gradient(var(--bone) 0 25%, var(--bg) 0 50%) 0 0 / 28px 28px;
+  animation: chk 1.6s linear infinite;
+}
+
+@keyframes chk {
+  to {
+    background-position: -56px 0;
+  }
+}
+
+.final h2 {
+  font-size: clamp(3rem, 9.5vw, 9rem);
+  max-width: 12ch;
+  margin-inline: auto;
+}
+
+.final .lede {
+  margin-inline: auto;
+}
+
+.trial.solo {
+  max-width: 660px;
+  margin: 40px auto 0;
+  border: 0;
+  padding: 0;
+  background: none;
+  text-align: left;
+}
+
+.trial.solo .micro,
+.trial.solo .form-msg {
+  text-align: center;
+}
+
+.foot {
+  border-top: var(--border-hair);
+  padding: 56px 0 28px;
+  padding-bottom: max(28px, env(safe-area-inset-bottom, 28px));
+}
+
+.foot-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 2fr;
+  gap: 40px;
+}
+
+.foot-brand p {
+  margin-top: 14px;
+  color: var(--mut);
+  max-width: 32ch;
+  font-size: 14.5px;
+}
+
+.foot-cols {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.foot h4 {
+  margin: 0 0 14px;
+  font: 700 11px var(--font-mono);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.foot ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 4px;
+}
+
+.foot ul a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  color: var(--mut);
+  font-size: 14.5px;
+  transition: color 0.2s;
+}
+
+.foot ul a:hover {
+  color: var(--bone);
+}
+
+.foot-legal {
+  margin-top: 44px;
+  padding-top: 20px;
+  border-top: var(--border-hair);
+  font: 400 11px var(--font-mono);
+  letter-spacing: 0.06em;
+  color: var(--mut-subtle);
+}
+
+@media (max-width: 720px) {
+  .foot-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .foot-cols {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .foot ul a {
+    min-height: 44px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .final-line {
+    display: none;
+  }
+}

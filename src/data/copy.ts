@@ -1,0 +1,350 @@
+export const MEDIA = {
+  gallopClose: 'https://www.draftly.space/preset-sites/gallop/media/gallop-close.mp4',
+  gallopWide: 'https://www.draftly.space/preset-sites/gallop/media/gallop-wide.mp4',
+  posterWide: 'https://www.draftly.space/preset-sites/gallop/media/poster-wide.jpg',
+} as const;
+
+export const BRAND = {
+  name: 'GALLOP',
+  title: 'GALLOP — Running Coach App',
+  fullTitle: 'GALLOP | Train like it matters. Running coach app and club',
+  description:
+    'Running-coach app site with a lime halftone horse riso hero, giant outlined wordmark, live pace and heart-rate HUD, invert cursor lens and a procedural plan builder.',
+} as const;
+
+export const LINKS = {
+  primary: '#plan',
+  secondary: '#app',
+  trial: '#trial',
+} as const;
+
+export const COPY = {
+  skipLink: 'Skip to the plan builder',
+  nav: {
+    links: [
+      { label: 'Plan', href: '#plan' },
+      { label: 'How it works', href: '#how' },
+      { label: 'App', href: '#app' },
+      { label: 'Results', href: '#results' },
+      { label: 'Pricing', href: '#pricing' },
+    ],
+    cta: 'Build my plan',
+  },
+  hero: {
+    eyebrow: 'Endurance coaching: app + club',
+    headlineParts: [
+      { text: 'Train like it ', accent: false },
+      { text: 'matters.', accent: true },
+    ],
+    sub: 'Adaptive plans, real coaches, and a club that notices when you skip Tuesday. From your first 5K to your fifth marathon.',
+    cta1: 'Build my plan',
+    cta2: 'See the app',
+    proof: [
+      { n: 38400, label: 'runners training', decimals: 0 },
+      { n: 1912, label: 'PBs last season', decimals: 0 },
+      { n: 4.9, label: 'App Store rating', decimals: 1 },
+    ],
+    hud: {
+      title: 'Live / Tuesday long run',
+      pace: 'Pace /km',
+      hr: 'Heart rate bpm',
+      cadence: 'Cadence spm',
+      dist: 'Distance km',
+      zone: 'Zone',
+    },
+    reticle: 'SUBJECT: EQUUS / 58 KM/H',
+    reticleSub: 'Pace: unfair',
+    scroll: 'Scroll to build your plan',
+  },
+  marquee: [
+    'Easy days easy',
+    'Hard days hard',
+    'Sleep is training',
+    'No junk miles',
+    'Consistency beats heroics',
+    'Show up Tuesday',
+  ],
+  plan: {
+    index: '01',
+    eyebrow: 'The plan builder',
+    titleParts: [
+      { text: 'Your race. Your weeks. ', accent: false },
+      { text: 'Mapped.', accent: true },
+    ],
+    sub: 'Four dials, ten seconds. This is what a Gallop plan looks like before your coach and the app make it yours.',
+    distanceLabel: 'Race distance',
+    weeksLabel: 'Weeks until race',
+    daysLabel: 'Days per week',
+    kmLabel: 'Current weekly km',
+    weeksUnit: 'weeks',
+    kmUnit: 'km',
+    chartTitle: 'Week-by-week volume',
+    chartHint: 'Hover or tab through the bars for the week detail.',
+    stats: {
+      peak: 'Peak week',
+      long: 'Longest run',
+      total: 'Total km',
+      runs: 'Runs',
+    },
+    phases: {
+      base: 'Base',
+      build: 'Build',
+      peak: 'Peak',
+      taper: 'Taper',
+      race: 'Race',
+    },
+    flag: 'Heads up: your longest run peaks at {long} km for a {race} km race. Add weeks or start from a bigger base for a safer build.',
+    note: 'Illustrative plan. After your 14-day baseline, your real plan adapts to your pace, heart rate and life.',
+    cta: 'Start the 7-day free trial',
+    emailLabel: 'Email',
+    emailPlaceholder: 'you@example.com',
+    micro: 'No card needed. Cancel in two taps.',
+    invalid: 'That email does not look right.',
+    success: 'You are in. Your plan and week one land in your inbox in a minute.',
+  },
+  how: {
+    index: '02',
+    eyebrow: 'How coaching works',
+    titleParts: [
+      { text: 'A coach in your pocket. ', accent: false },
+      { text: 'A club on your back.', accent: true },
+    ],
+    sub: 'Not a spreadsheet with a logo. A loop that watches how you actually run, then moves the plan to fit.',
+    steps: [
+      {
+        n: '01',
+        title: 'Baseline',
+        text: 'Two weeks of honest numbers. Sync your watch or log by hand. We read your pace, your heart rate and how fast you fall apart, then set your zones.',
+        tag: 'Day 1-14',
+      },
+      {
+        n: '02',
+        title: 'Plan',
+        text: 'Weekly volume, long runs, quality sessions and step-back weeks, built backward from race day so the peak lands when it should.',
+        tag: 'Built backward',
+      },
+      {
+        n: '03',
+        title: 'Daily brief',
+        text: 'Each morning: the session, the target heart rate, the why. A note from your coach when the numbers look off. No guessing at 6 a.m.',
+        tag: 'Every run',
+      },
+      {
+        n: '04',
+        title: 'Adapt',
+        text: 'Sick, travelling, tired. Tell us and the week reflows without guilt trips. (Small ones, maybe. Your club will ask where you were.)',
+        tag: 'Weekly',
+      },
+    ],
+  },
+  band: {
+    kicker: 'The engine',
+    title: 'NO JUNK MILES.',
+    sub: 'Every kilometre has a job. If it does not, we cut it.',
+    stats: [
+      { n: 92, suffix: '%', decimals: 0, label: 'finish within 3% of goal time' },
+      { n: 1.6, suffix: ' pts', decimals: 1, label: 'fewer injury weeks per season' },
+    ],
+  },
+  app: {
+    index: '03',
+    eyebrow: 'The app',
+    titleParts: [
+      { text: 'Today’s run, in ', accent: false },
+      { text: 'one glance.', accent: true },
+    ],
+    sub: 'Your session, your zones, your coach’s note. Built for a sweaty thumb at 5:45 a.m.',
+    features: [
+      {
+        title: 'Live zones',
+        text: 'Heart rate on your wrist and in your ear, so easy stays easy and hard stays honest.',
+      },
+      {
+        title: 'Adaptive weeks',
+        text: 'Skip, swap or shorten a run. The week rebalances in seconds.',
+      },
+      {
+        title: 'Coach notes',
+        text: 'Real humans review your week and leave notes that are not copy and paste.',
+      },
+      {
+        title: 'Club runs',
+        text: 'Find the Saturday group in your city. Pace-matched, coffee optional.',
+      },
+    ],
+    phone: {
+      day: 'TUE 14 OCT',
+      week: 'WEEK 9 / 16',
+      session: 'Tempo',
+      detail: '8 km: 2 easy, 4 at tempo, 2 easy',
+      target: 'Target 4:25 /km',
+      zones: ['Z1', 'Z2', 'Z3', 'Z4', 'Z5'],
+      note: ['Coach Imani', 'Hold back the first 2 km.', 'Thursday hills will thank you.'],
+      start: 'START RUN',
+      week2: [
+        'Mon rest',
+        'Tue tempo 8',
+        'Wed easy 6',
+        'Thu hills 7',
+        'Fri rest',
+        'Sat long 22',
+        'Sun easy 5',
+      ],
+    },
+  },
+  results: {
+    index: '04',
+    eyebrow: 'Results',
+    titleParts: [
+      { text: 'PBs do not lie. ', accent: false },
+      { text: 'Neither do we.', accent: true },
+    ],
+    sub: 'Sample runners, real numbers. Before and after a Gallop block.',
+    stats: [
+      { n: 38400, suffix: '', label: 'runners training' },
+      { n: 1912, suffix: '', label: 'PBs last season' },
+      { n: 92, suffix: '%', label: 'hit their goal window' },
+    ],
+    cards: [
+      {
+        bib: '4021',
+        name: 'Maya R.',
+        race: 'Marathon',
+        weeks: 18,
+        before: '3:42:10',
+        after: '3:09:48',
+        delta: '-32:22',
+        quote:
+          'I used to finish marathons. Now I race them. The step-back weeks saved my knees and my sanity.',
+      },
+      {
+        bib: '1187',
+        name: 'Dev K.',
+        race: 'Half marathon',
+        weeks: 12,
+        before: '1:58:30',
+        after: '1:41:12',
+        delta: '-17:18',
+        quote:
+          'Desk job, two kids, four runs a week. The plan fit around the school run, not the other way round.',
+      },
+      {
+        bib: '0733',
+        name: 'Tomasz L.',
+        race: '10K',
+        weeks: 10,
+        before: '52:14',
+        after: '43:55',
+        delta: '-8:19',
+        quote: 'My coach noticed I ran every easy day too hard. Embarrassing. Fixed in a month.',
+      },
+      {
+        bib: '0092',
+        name: 'Aiko S.',
+        race: '5K',
+        weeks: 8,
+        before: '27:40',
+        after: '22:31',
+        delta: '-5:09',
+        quote: 'First race at 41. Now I am the person who says it is only a 5K.',
+      },
+    ],
+    before: 'Before',
+    after: 'After',
+  },
+  pricing: {
+    index: '05',
+    eyebrow: 'Pricing',
+    titleParts: [
+      { text: 'Cheaper than a ', accent: false },
+      { text: 'physio visit.', accent: true },
+    ],
+    sub: 'Every paid plan starts with a 7-day free trial. Cancel in two taps.',
+    monthly: 'Monthly',
+    yearly: 'Yearly',
+    save: 'Save 25%',
+    per: '/mo',
+    billedYearly: 'billed yearly',
+    billedMonthly: 'billed monthly',
+    tiers: [
+      {
+        name: 'Stride',
+        blurb: 'For the curious.',
+        price: [0, 0] as const,
+        features: ['Run logging and stats', 'One static plan', 'Weekly summary email'],
+        cta: 'Start free',
+        featured: false,
+      },
+      {
+        name: 'Gallop',
+        blurb: 'For anyone with a race on the calendar.',
+        price: [19, 14] as const,
+        features: [
+          'Adaptive plans, 5K to marathon',
+          'Live heart rate zones',
+          'Weekly coach notes',
+          'Club runs in your city',
+        ],
+        cta: 'Start the 7-day free trial',
+        featured: true,
+        badge: 'Most runners',
+      },
+      {
+        name: 'Stable',
+        blurb: 'For goal times with a deadline.',
+        price: [49, 39] as const,
+        features: [
+          'Everything in Gallop',
+          'Monthly 1:1 video review',
+          'Race-week strategy call',
+          'Strength and gait programme',
+        ],
+        cta: 'Start the 7-day free trial',
+        featured: false,
+      },
+    ],
+  },
+  cta: {
+    titleParts: [
+      { text: 'The finish line is ', accent: false },
+      { text: 'closer', accent: true },
+      { text: ' than you think.', accent: false },
+    ],
+    sub: 'Seven days free. One plan. One coach who knows your name and your long run.',
+    button: 'Start the 7-day free trial',
+    emailPlaceholder: 'you@example.com',
+    micro: 'No card needed. Cancel in two taps.',
+    invalid: 'That email does not look right.',
+    success: 'You are in. Check your inbox: week one is on its way.',
+  },
+  footer: {
+    blurb: 'Endurance coaching for people with jobs, knees and goals.',
+    cols: [
+      {
+        title: 'Product',
+        links: [
+          { label: 'Plan builder', href: '#plan' },
+          { label: 'The app', href: '#app' },
+          { label: 'Pricing', href: '#pricing' },
+        ],
+      },
+      {
+        title: 'Club',
+        links: [
+          { label: 'Run clubs', href: '#app' },
+          { label: 'Coaches', href: '#how' },
+          { label: 'Race calendar', href: '#results' },
+        ],
+      },
+      {
+        title: 'Company',
+        links: [
+          { label: 'About', href: '#how' },
+          { label: 'Careers', href: '#join' },
+          { label: 'Contact', href: '#join' },
+        ],
+      },
+    ],
+    legal: '© 2026 Gallop Training Ltd.',
+  },
+} as const;

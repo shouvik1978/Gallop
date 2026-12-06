@@ -1,0 +1,6 @@
+{
+  "name": "GALLOP — Running Coach App",
+  "description": "Running-coach app site with a lime halftone horse riso hero, giant outlined wordmark, live pace and heart-rate HUD, invert cursor lens and a procedural plan builder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

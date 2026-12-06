@@ -1,0 +1,118 @@
+.band {
+  position: relative;
+  background: var(--accent);
+  color: var(--bg);
+  min-height: clamp(540px, 60vw, 780px);
+  overflow: hidden;
+  isolation: isolate;
+  display: flex;
+  align-items: flex-end;
+}
+
+.band-giant {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  margin: 0;
+  padding: 0 0 0 2vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  -webkit-text-stroke: clamp(4px, 0.6vw, 9px) var(--accent);
+  paint-order: stroke fill;
+  font: 400 clamp(5rem, 21.5vw, 20rem) / 0.84 var(--font-display);
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: var(--bg);
+  pointer-events: none;
+}
+
+.band-giant span {
+  display: block;
+  will-change: transform;
+}
+
+.band-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+  mix-blend-mode: darken;
+}
+
+.band-copy {
+  position: relative;
+  z-index: 4;
+  padding-bottom: clamp(24px, 4vw, 48px);
+  padding-top: 80px;
+  display: grid;
+  gap: 12px;
+  justify-items: end;
+  text-align: right;
+}
+
+.band-sub {
+  background: var(--bg);
+  color: var(--accent);
+  padding: 0.7em 1em;
+  font: 700 12.5px / 1.4 var(--font-mono);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  max-width: 46ch;
+}
+
+.band-stats {
+  list-style: none;
+  margin: 6px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+.band-stats li {
+  background: var(--bg);
+  color: var(--bone);
+  padding: 12px 18px;
+  display: grid;
+  gap: 2px;
+}
+
+.band-stats b {
+  font: 400 44px / 1 var(--font-display);
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.band-stats span {
+  font: 400 10.5px var(--font-mono);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--mut);
+}
+
+@media (max-width: 720px) {
+  .band {
+    min-height: 660px;
+  }
+
+  .band-giant {
+    justify-content: flex-start;
+    padding-top: 70px;
+  }
+
+  .band-copy {
+    justify-items: start;
+    text-align: left;
+  }
+
+  .band-stats {
+    justify-content: flex-start;
+  }
+
+  .band-stats b {
+    font-size: 34px;
+  }
+}
